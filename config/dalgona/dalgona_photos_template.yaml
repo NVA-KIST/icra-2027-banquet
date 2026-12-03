@@ -1,0 +1,30 @@
+# Copy to config/dalgona/intact/<shape>/dalgona_<shape>_<sample>_photos.yaml; set project_root: ../../../.. and fill paths and measured dimensions.
+# Photos may be HEIC/JPEG/PNG; build_dalgona.py always converts to <folder>/front.png, back.png first.
+project_root: ../..
+output: outputs/dalgona/REPLACE_SHAPE/REPLACE_SAMPLE
+photos:
+  front: data/real/REPLACE_SHAPE/REPLACE_SAMPLE/front.png
+  back: data/real/REPLACE_SHAPE/REPLACE_SAMPLE/back.png
+  # Optional masks: white object / black background, same oriented size as photo.
+  # front_mask: data/real/REPLACE_SHAPE/REPLACE_SAMPLE/front_mask.png
+  # back_mask: data/real/REPLACE_SHAPE/REPLACE_SAMPLE/back_mask.png
+  hsv_lower: [5, 10, 40]
+  hsv_upper: [40, 255, 255]
+  texture_size: 2048
+  padding_px: 60
+  front_texture_scale: 1.0
+  back_texture_scale: 1.0
+  front_rotation_deg: 0
+  back_rotation_deg: 0
+dimensions:
+  # Required; deliberately no previous candy measurements reused here.
+  outer_diameter_mm: null
+  flat_diameter_mm: null
+  center_thickness_mm: null
+  rim_thickness_mm: null
+  radial_handle_fraction: 0.11428571428571428
+  vertical_handle_fraction: 0.175
+outline: circle  # axisymmetric like umbrella_1; photo = follow photo outline
+outline_smoothing: 2.0
+angular_samples: 512
+radial_samples: 192  # half for the flat face, half (96) for the rounded rim

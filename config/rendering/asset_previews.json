@@ -1,0 +1,265 @@
+{
+  "v1": {
+    "asset": "assets/tools/fixtures/three_point_fixture_v01/three_point_fixture.blend",
+    "scene": "Fixture_V01_Review",
+    "closed": 70,
+    "opened": 1,
+    "exclude": [
+      "Presentation_Ground"
+    ],
+    "mechanism_hide": [
+      "REFERENCE_Dalgona_75mm"
+    ],
+    "output_dir": "outputs/tools/fixture_v01"
+  },
+  "v2": {
+    "asset": "assets/tools/fixtures/three_point_fixture_v02/three_point_fixture.blend",
+    "scene": "Fixture_V02_Single_Handle",
+    "closed": 1,
+    "opened": 45,
+    "exclude": [],
+    "mechanism_hide": [
+      "V02_REFERENCE_Dalgona_Umbrella_UP"
+    ],
+    "output_dir": "outputs/tools/fixture_v02"
+  },
+  "needle_v01": {
+    "asset": "assets/tools/needle/with_camera/v01/needle_tool.blend",
+    "scene": "Needle_V01_Assembly",
+    "closed": 1,
+    "exclude": [],
+    "output_dir": "outputs/tools/needle/with_camera/v01",
+    "aliases": [
+      "assets/tools/needle/with_camera/v01/needle_camera.blend"
+    ],
+    "output_names": {
+      "camera_view": "d405_needle_view",
+      "front": "tool_front",
+      "diag": "tool_diag",
+      "perspective": "tool",
+      "animation": "compression",
+      "stereo_left": "stereo_left",
+      "stereo_right": "stereo_right",
+      "stereo_pair": "stereo_pair"
+    }
+  },
+  "needle_workcell_v01": {
+    "asset": "assets/tools/needle/with_camera/v01/workcell.blend",
+    "scene": "Needle_V01_Workcell",
+    "closed": 1,
+    "output_dir": "outputs/tools/needle/with_camera/v01",
+    "output_names": {
+      "front": "workcell_front",
+      "diag": "workcell_diag",
+      "perspective": "workcell",
+      "camera_view": "d405_workcell_view",
+      "animation": "workcell_animation",
+      "stereo_left": "stereo_left",
+      "stereo_right": "stereo_right",
+      "stereo_pair": "stereo_pair"
+    }
+  },
+  "dalgona_umbrella_1": {
+    "asset": "assets/dalgona/intact/umbrella_1/model.blend",
+    "aliases": [
+      "outputs/dalgona/umbrella/1/model.blend"
+    ],
+    "output_dir": "outputs/dalgona/umbrella/1"
+  },
+  "dalgona_umbrella_2": {
+    "asset": "assets/dalgona/intact/umbrella_2/model.blend",
+    "aliases": [
+      "outputs/dalgona/umbrella/2/model.blend"
+    ],
+    "output_dir": "outputs/dalgona/umbrella/2"
+  },
+  "dalgona_umbrella_3": {
+    "asset": "assets/dalgona/intact/umbrella_3/model.blend",
+    "aliases": [
+      "outputs/dalgona/umbrella/3/model.blend"
+    ],
+    "output_dir": "outputs/dalgona/umbrella/3"
+  },
+  "dalgona_umbrella_4": {
+    "asset": "assets/dalgona/intact/umbrella_4/model.blend",
+    "aliases": [
+      "outputs/dalgona/umbrella/4/model.blend"
+    ],
+    "output_dir": "outputs/dalgona/umbrella/4"
+  },
+  "needle_v02": {
+    "asset": "assets/tools/needle/with_camera/v02/needle_camera.blend",
+    "scene": "Needle_V02_Assembly",
+    "closed": 1,
+    "output_dir": "outputs/tools/needle/with_camera/v02",
+    "output_names": {
+      "front": "tool_front",
+      "diag": "tool_diag",
+      "perspective": "tool",
+      "animation": "compression",
+      "camera_view": "camera_view",
+      "stereo_left": "stereo_left",
+      "stereo_right": "stereo_right",
+      "stereo_pair": "stereo_pair"
+    }
+  },
+  "needle_workcell_v02": {
+    "asset": "assets/tools/needle/with_camera/v02/workcell.blend",
+    "scene": "Needle_V02_Workcell",
+    "closed": 1,
+    "output_dir": "outputs/tools/needle/with_camera/v02",
+    "output_names": {
+      "front": "workcell_front",
+      "diag": "workcell_diag",
+      "perspective": "workcell",
+      "stereo_left": "inspection_left",
+      "stereo_right": "inspection_right",
+      "stereo_pair": "inspection_stereo",
+      "animation": "inspection_cycle",
+      "camera_view": "camera_view"
+    }
+  },
+  "d405": {
+    "asset": "assets/cameras/realsense/d405/d405.blend",
+    "scene": "D405_Asset",
+    "closed": 1,
+    "output_dir": "outputs/cameras/realsense/d405"
+  },
+  "needle_mounted": {
+    "asset": "assets/tools/needle/with_camera/v03/needle_camera.blend",
+    "scene": "Needle_V02_Assembly",
+    "closed": 1,
+    "output_dir": "outputs/tools/needle/with_camera/v03",
+    "output_names": {
+      "front": "tool_front",
+      "diag": "tool_diag",
+      "perspective": "tool",
+      "animation": "compression"
+    }
+  },
+  "needle_workcell_mounted": {
+    "asset": "assets/tools/needle/with_camera/v03/workcell.blend",
+    "scene": "Needle_V02_Workcell",
+    "closed": 1,
+    "output_dir": "outputs/tools/needle/with_camera/v03",
+    "output_names": {
+      "front": "workcell_front",
+      "diag": "workcell_diag",
+      "perspective": "workcell",
+      "stereo_left": "inspection_left",
+      "stereo_right": "inspection_right",
+      "stereo_pair": "inspection_stereo",
+      "animation": "workcell_animation"
+    },
+    "camera_video_names": {
+      "D405_Left": "d405_left_animation",
+      "D405_Right": "d405_right_animation"
+    }
+  },
+  "needle_standalone": {
+    "asset": "assets/tools/needle/standalone/v01/needle.blend",
+    "scene": "Needle_V01_Assembly",
+    "closed": 1,
+    "output_dir": "outputs/tools/needle/standalone/v01",
+    "output_names": {
+      "animation": "compression"
+    }
+  },
+  "robot_station": {
+    "asset": "assets/booth/robot_station/v01/station.blend",
+    "scene": "Robot_Station",
+    "closed": 1,
+    "output_dir": "outputs/booth/robot_station/v01",
+    "output_names": {
+      "front": "front",
+      "diag": "diag",
+      "perspective": "overview",
+      "animation": "station_animation"
+    }
+  },
+  "camera_zed2i": {
+    "asset": "assets/cameras/zed/zed2i/zed2i.blend",
+    "scene": "ZED2I_Model",
+    "output_dir": "outputs/cameras/zed/zed2i",
+    "preview_front_axis": "-Z",
+    "preview_up_axis": "+Y"
+  },
+  "camera_d435": {
+    "asset": "assets/cameras/realsense/d435/d435.blend",
+    "scene": "D435_Model",
+    "output_dir": "outputs/cameras/realsense/d435",
+    "preview_front_axis": "-Z",
+    "preview_up_axis": "+Y"
+  },
+  "robot_station_zed": {
+    "asset": "assets/booth/robot_station/v02/station.blend",
+    "scene": "Robot_Station",
+    "closed": 1,
+    "output_dir": "outputs/booth/robot_station/v02",
+    "output_names": {
+      "front": "front",
+      "diag": "diag",
+      "perspective": "overview",
+      "stereo_left": "zed_left",
+      "stereo_right": "zed_right",
+      "stereo_pair": "zed_stereo",
+      "animation": "station_animation"
+    },
+    "camera_video_names": {
+      "ZED_Left": "zed_left_animation",
+      "ZED_Right": "zed_right_animation"
+    },
+    "video_resolution": [
+      1280,
+      720
+    ]
+  },
+  "banquet_v01": {
+    "asset": "assets/booth/banquet/v01/banquet.blend",
+    "scene": "Banquet_Booth",
+    "output_dir": "outputs/booth/banquet/v01",
+    "camera": "Booth_Front",
+    "closed": 1
+  },
+  "scoring_zone_v02": {
+    "asset": "assets/booth/scoring_zone/v02/scoring_zone.blend",
+    "scene": "Scoring_Zone",
+    "output_dir": "outputs/booth/scoring_zone/v02",
+    "preview_background_rgb": [
+      185,
+      187,
+      189
+    ],
+    "output_names": {
+      "perspective": "overview"
+    }
+  },
+  "robot_station_raised_v03": {
+    "asset": "assets/booth/robot_station/v03/station.blend",
+    "scene": "Robot_Station",
+    "closed": 1,
+    "output_dir": "outputs/booth/robot_station/v03",
+    "output_names": {
+      "front": "front",
+      "diag": "diag",
+      "perspective": "overview",
+      "stereo_left": "zed_left",
+      "stereo_right": "zed_right",
+      "stereo_pair": "zed_stereo",
+      "animation": "station_animation"
+    },
+    "camera_video_names": {
+      "ZED_Left": "zed_left_animation",
+      "ZED_Right": "zed_right_animation"
+    },
+    "video_resolution": [
+      1280,
+      720
+    ],
+    "preview_background_rgb": [
+      185,
+      187,
+      189
+    ]
+  }
+}

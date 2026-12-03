@@ -1,0 +1,40 @@
+{
+  "source": "assets/tools/needle/with_camera/v01/needle_tool.blend",
+  "exports": [
+    {
+      "output": "assets/tools/needle/with_camera/v01/needle_camera.blend",
+      "scenes": [
+        "Needle_V01_Assembly",
+        "Needle_V01_Exploded"
+      ],
+      "active_scene": "Needle_V01_Assembly",
+      "active_camera": "NE01_Inspection_Camera_APPROX",
+      "open_in_camera_view": true,
+      "show_camera_helpers": true,
+      "view_target": [
+        0.015,
+        0,
+        -0.085
+      ],
+      "view_distance": 0.34,
+      "render_output_dir": "outputs/tools/needle/with_camera/v01"
+    },
+    {
+      "output": "assets/tools/needle/with_camera/v01/workcell.blend",
+      "scenes": [
+        "Needle_V01_Workcell"
+      ],
+      "active_scene": "Needle_V01_Workcell",
+      "active_camera": "NCELL_Inspection_Camera_APPROX",
+      "open_in_camera_view": true,
+      "show_camera_helpers": true,
+      "view_target": [
+        0.43,
+        0,
+        0.37
+      ],
+      "view_distance": 1.65,
+      "render_output_dir": "outputs/tools/needle/with_camera/v01"
+    }
+  ]
+}

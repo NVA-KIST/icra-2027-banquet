@@ -1,0 +1,91 @@
+{
+  "asset_dir": "assets/cameras/realsense/d405",
+  "mesh": "assets/cameras/realsense/d405/source/d405.stl",
+  "camera_file": "assets/cameras/realsense/d405/d405.blend",
+  "output_dir": "outputs/cameras/realsense/d405",
+  "body_m": [
+    0.042,
+    0.042,
+    0.023
+  ],
+  "rear_hole_spacing_m": 0.02,
+  "rear_thread": "M3 x 0.5",
+  "maximum_thread_engagement_m": 0.004,
+  "baseline_m": 0.018,
+  "optical_z_from_front_m": 0.0038,
+  "front_z_in_existing_axis_m": -0.0178,
+  "usb_side_x_m": 0.021,
+  "usb_z_from_front_m": 0.01818,
+  "mount_plate_m": [
+    0.036,
+    0.032,
+    0.003
+  ],
+  "camera_screw_length_m": 0.006,
+  "clearance_hole_radius_m": 0.0017,
+  "beam_width_m": 0.006,
+  "beam_depth_m": 0.007,
+  "beam_y_m": 0.012,
+  "cable_radius_m": 0.002,
+  "cable_points_tool_m": [
+    [
+      0.147,
+      0,
+      -0.05062
+    ],
+    [
+      0.17,
+      -0.025,
+      -0.047
+    ],
+    [
+      0.15,
+      -0.052,
+      -0.015
+    ],
+    [
+      0.095,
+      -0.058,
+      0.006
+    ],
+    [
+      0.047,
+      -0.042,
+      -0.01
+    ],
+    [
+      0.034,
+      -0.032,
+      -0.025
+    ],
+    [
+      0.015,
+      -0.034,
+      0.018
+    ]
+  ],
+  "assemblies": [
+    {
+      "source": "assets/tools/needle/with_camera/v02/needle_camera.blend",
+      "output": "assets/tools/needle/with_camera/v03/needle_camera.blend",
+      "scene": "Needle_V02_Assembly",
+      "prefix": "NE01"
+    },
+    {
+      "source": "assets/tools/needle/with_camera/v02/workcell.blend",
+      "output": "assets/tools/needle/with_camera/v03/workcell.blend",
+      "scene": "Needle_V02_Workcell",
+      "prefix": "NCELL"
+    }
+  ],
+  "validation_file": "outputs/validation/d405_mount.json",
+  "datasheet": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf",
+  "assumptions": [
+    "Mount bracket and tool-side fasteners are design concepts; stiffness/strength unverified",
+    "USB plug envelope and cable route are approximate; connector clearance must be checked with actual cable",
+    "Camera optics nominal; no device calibration",
+    "STL screw bores omit helical threads"
+  ],
+  "assembly_output_dir": "outputs/tools/needle/with_camera/v03",
+  "include_cable": false
+}

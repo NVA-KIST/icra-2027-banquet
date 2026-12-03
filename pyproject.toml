@@ -1,0 +1,21 @@
+[project]
+name = "icra-2027-banquet"
+version = "0.1.0"
+description = "ICRA 2027 Banquet asset and measured-path tools"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "imageio-ffmpeg",
+    "matplotlib",
+    "numpy",
+    "opencv-python",
+    "pillow",
+    "pillow-heif",
+    "pyyaml",
+    "rosbags",
+    "scipy",
+    "trimesh",
+]
+
+[tool.uv]
+# Existing scripts remain the entry points; Blender/Isaac use their own Python.
+package = false

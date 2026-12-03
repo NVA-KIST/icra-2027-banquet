@@ -1,0 +1,37 @@
+{
+  "source_blend": "assets/booth/robot_station/v02/station.blend",
+  "capture": "experiment/path/banquet_umbrella_measured_path_261202/data/zed_stereo_capture",
+  "path": "experiment/path/banquet_umbrella_measured_path_261202/output/path",
+  "output": "experiment/path/banquet_umbrella_measured_path_261202/output",
+  "fps": 24,
+  "video_stride": 1,
+  "video_width": 960,
+  "video_height": 720,
+  "clearance_m": 0.0008,
+  "transfer_height_m": 0.055,
+  "inspection_height_m": 0.035,
+  "transition_frames": 18,
+  "hold_frames": 12,
+  "cookie_radius_px": 95,
+  "scope": "Experimental object-centered rigid registration; no measured camera-to-robot extrinsics. Image-derived groove centerline with ZED surface depth; not resolved groove-bottom depth. Baked six-joint kinematics, no contact/force/fracture or autonomous visual decision.",
+  "video_views": [
+    "overview",
+    "dalgona"
+  ],
+  "video_engine": "BLENDER_EEVEE",
+  "video_samples": 32,
+  "video_background_color": "0xb9bbbd",
+  "video_backdrop_color": [
+    0.45,
+    0.46,
+    0.48,
+    1.0
+  ],
+  "isaac_ambient_intensity": 700,
+  "video_composite_files": {
+    "blender": "experiment/path/banquet_umbrella_measured_path_261202/output/blender/robot_dalgona_blender.mp4",
+    "isaacsim": "experiment/path/banquet_umbrella_measured_path_261202/output/isaacsim/robot_dalgona_isaacsim.mp4"
+  },
+  "log": "experiment/path/banquet_umbrella_measured_path_261202/log",
+  "resume_status": "experiment/path/banquet_umbrella_measured_path_261202/log/render_261203/resume_status.json"
+}

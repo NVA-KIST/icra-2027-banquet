@@ -1,0 +1,154 @@
+{
+  "asset": "assets/booth/banquet/v02/banquet.blend",
+  "scene": "Banquet_Booth",
+  "output_dir": "outputs/booth/banquet/v02/blender",
+  "samples": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "captures": [
+    {
+      "name": "front_inspection",
+      "camera": "Booth_Front",
+      "frame": 1
+    },
+    {
+      "name": "overview",
+      "camera": "Booth_Overview",
+      "frame": 84
+    },
+    {
+      "name": "approach",
+      "camera": "Booth_Front",
+      "frame": 60
+    },
+    {
+      "name": "work_pose",
+      "camera": "Booth_Front",
+      "frame": 84
+    },
+    {
+      "name": "retract",
+      "camera": "Booth_Front",
+      "frame": 132
+    },
+    {
+      "name": "reinspection",
+      "camera": "Booth_Front",
+      "frame": 168
+    },
+    {
+      "name": "robot_01_umbrella_work",
+      "camera": "R01_Work_Close",
+      "frame": 84,
+      "resolution": [
+        1000,
+        800
+      ]
+    },
+    {
+      "name": "robot_01_umbrella_inspection_d405",
+      "camera": "R01_D405_Left",
+      "frame": 1,
+      "resolution": [
+        1000,
+        800
+      ]
+    },
+    {
+      "name": "robot_02_star_work",
+      "camera": "R02_Work_Close",
+      "frame": 84,
+      "resolution": [
+        1000,
+        800
+      ]
+    },
+    {
+      "name": "robot_02_star_inspection_d405",
+      "camera": "R02_D405_Left",
+      "frame": 1,
+      "resolution": [
+        1000,
+        800
+      ]
+    },
+    {
+      "name": "robot_03_circle_work",
+      "camera": "R03_Work_Close",
+      "frame": 84,
+      "resolution": [
+        1000,
+        800
+      ]
+    },
+    {
+      "name": "robot_03_circle_inspection_d405",
+      "camera": "R03_D405_Left",
+      "frame": 1,
+      "resolution": [
+        1000,
+        800
+      ]
+    },
+    {
+      "name": "scoring_umbrella",
+      "camera": "Score_Evaluation_Camera",
+      "frame": 1,
+      "resolution": [
+        1000,
+        800
+      ]
+    },
+    {
+      "name": "scoring_star",
+      "camera": "Score_Evaluation_Camera",
+      "frame": 84,
+      "resolution": [
+        1000,
+        800
+      ]
+    },
+    {
+      "name": "scoring_circle",
+      "camera": "Score_Evaluation_Camera",
+      "frame": 168,
+      "resolution": [
+        1000,
+        800
+      ]
+    },
+    {
+      "name": "scoring_station",
+      "camera": "Scoring_Close",
+      "frame": 84,
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "name": "participant_table",
+      "camera": "Participant_Close",
+      "frame": 1,
+      "resolution": [
+        1200,
+        1000
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "name": "banquet_overview",
+      "camera": "Booth_Front",
+      "first_frame": 1,
+      "last_frame": 192,
+      "engine": "BLENDER_EEVEE"
+    }
+  ],
+  "capture_names": [
+    "front_inspection",
+    "overview"
+  ]
+}

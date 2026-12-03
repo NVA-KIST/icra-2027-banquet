@@ -1,0 +1,31 @@
+{
+  "source_tool": "assets/tools/needle/with_camera/v01/needle_camera.blend",
+  "source_workcell": "assets/tools/needle/with_camera/v01/workcell.blend",
+  "asset_dir": "assets/tools/needle/with_camera/v02",
+  "output_dir": "outputs/tools/needle/with_camera/v02",
+  "validation_file": "outputs/validation/needle_inspection_v02.json",
+  "camera_mount_xyz_m": [0.095, 0.0, -0.051],
+  "camera_mount_rotation_deg": [0.0, 0.0, 0.0],
+  "baseline_m": 0.018,
+  "optical_plane_z_m": -0.014,
+  "nominal_fov_deg": [84.0, 58.0],
+  "resolution": [1280, 720],
+  "sensor_width_mm": 36.0,
+  "intrinsics_status": "nominal FOV-derived ideal pinhole; not device calibration; no lens distortion or sensor noise",
+  "spec_source": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf",
+  "spec_pages": "64 (18 mm baseline, 84 x 58 degrees depth FOV), 66 (42 x 42 x 23 mm envelope)",
+  "inspection_tip_clearance_m": 0.035,
+  "transfer_tip_clearance_m": 0.050,
+  "work_tip_clearance_m": 0.003,
+  "fps": 24,
+  "phases": [
+    [1, "INSPECT / LEFT + RIGHT"],
+    [24, "MOVE TO WORK - RAISED"],
+    [60, "APPROACH"],
+    [84, "WORK POSE / PATH PENDING"],
+    [108, "RETRACT"],
+    [132, "MOVE TO INSPECTION - RAISED"],
+    [168, "RE-INSPECT / LEFT + RIGHT"],
+    [192, "END"]
+  ]
+}

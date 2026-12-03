@@ -1,0 +1,18 @@
+{
+  "zed2i": {
+    "asset_dir": "assets/cameras/zed/zed2i",
+    "source_mesh": "source/zed2i.stl",
+    "format": "stl",
+    "rotation": [[0,-1,0],[0,0,1],[-1,0,0]],
+    "expected_size_m": [0.17525,0.03025,0.043102],
+    "description": "Official Stereolabs mesh; visualization materials added."
+  },
+  "d435": {
+    "asset_dir": "assets/cameras/realsense/d435",
+    "source_mesh": "source/d435.dae",
+    "format": "dae",
+    "rotation": [[-1,0,0],[0,1,0],[0,0,-1]],
+    "expected_size_m": [0.09,0.025,0.02505],
+    "description": "Official RealSense D435 mesh; visualization materials added."
+  }
+}

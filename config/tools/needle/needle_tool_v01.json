@@ -1,0 +1,48 @@
+{
+  "status": "concept; dimensions are assumptions except explicitly sourced envelopes",
+  "asset_dir": "assets/tools/needle/with_camera/v01",
+  "fixture": "assets/tools/fixtures/three_point_fixture_v02/three_point_fixture.blend",
+  "robot": "assets/robots/doosan_m1013/3D_demo/doosan_m1013_dalgona.blend",
+  "robot_scene": "Doosan M1013",
+  "units": "m",
+  "tool_axis": "local -Z, origin at robot mating face",
+  "rest_tip_z": -0.18,
+  "compression_travel": 0.006,
+  "adapter_radius": 0.032,
+  "adapter_depth": 0.008,
+  "illustrative_bolt_circle_radius": 0.024,
+  "illustrative_bolt_count": 4,
+  "bolt_layout_verified": false,
+  "guide_x": 0.018,
+  "guide_radius": 0.003,
+  "spring_top_z": -0.043,
+  "spring_bottom_z": -0.085,
+  "spring_radius": 0.007,
+  "spring_wire_radius": 0.0007,
+  "spring_turns": 8,
+  "spring_rate_N_per_mm": null,
+  "preload_N": null,
+  "d405_envelope_m": [
+    0.042,
+    0.042,
+    0.023
+  ],
+  "d405_envelope_source": "https://www.realsenseai.com/products/stereo-depth-camera-d405/",
+  "d405_mount_xyz": [
+    0.063,
+    0,
+    -0.051
+  ],
+  "d405_is_placeholder": true,
+  "fixture_surface_z": 0.017,
+  "review_tip_clearance": 0.003,
+  "animation": {
+    "start": 1,
+    "compressed": 49,
+    "hold": 73,
+    "end": 121,
+    "fps": 24
+  },
+  "output_dir": "outputs/tools/needle/with_camera/v01",
+  "usd_output": "assets/tools/needle/standalone/v01/needle.usdc"
+}

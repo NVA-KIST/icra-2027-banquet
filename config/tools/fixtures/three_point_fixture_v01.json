@@ -1,0 +1,30 @@
+{
+  "reference_dalgona": {
+    "diameter_mm": 75,
+    "central_thickness_mm": 6,
+    "rim_thickness_mm": 2,
+    "flat_face_diameter_mm": 68,
+    "asset_glb": "assets/dalgona/intact/umbrella_1/model.glb",
+    "source": "existing model_info.json; no new measurement",
+    "front_normal_in_imported_world": [
+      0,
+      -1,
+      0
+    ],
+    "required_orientation": "umbrella front +Z, back supported"
+  },
+  "fixture_assumptions_mm": {
+    "base_width": 160,
+    "base_thickness": 8,
+    "support_radius": 33,
+    "support_top": 17,
+    "candy_center_height": 20,
+    "jaw_release_travel": 6,
+    "jaw_angles_deg": [
+      90,
+      210,
+      330
+    ],
+    "status": "design assumptions for discussion, not measured hardware"
+  }
+}

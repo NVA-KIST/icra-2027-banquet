@@ -1,0 +1,17 @@
+{
+  "project_root": "../..",
+  "scene": "assets/robots/doosan_m1013/3D_demo/doosan_m1013_dalgona.blend",
+  "candy": "outputs/dalgona/intact/umbrella/1/model.blend",
+  "assembly": "assets/robots/doosan_m1013/3D_demo/doosan_m1013_umbrella_1.blend",
+  "output": "outputs/robot/umbrella_1_trajectory",
+  "reference_size_px": 768,
+  "reference_width_m": 0.09,
+  "path_output": "data/paths/umbrella_1_image_path.json",
+  "extraction": {
+    "blur_sigma_px": 3,
+    "blackhat_size_px": 45,
+    "threshold": 18,
+    "roi_radius_mm": 31.05,
+    "sample_spacing_mm": 0.25
+  }
+}

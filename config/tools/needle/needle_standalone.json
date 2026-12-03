@@ -1,0 +1,26 @@
+{
+  "source": "assets/tools/needle/with_camera/v01/needle_tool.blend",
+  "exports": [
+    {
+      "output": "assets/tools/needle/standalone/v01/needle.blend",
+      "scenes": [
+        "Needle_V01_Assembly",
+        "Needle_V01_Exploded"
+      ],
+      "active_scene": "Needle_V01_Assembly",
+      "active_camera": "Needle_V01_Assembly_Review_Camera",
+      "exclude_collections": [
+        "NE01_CAMERA_PROXY",
+        "NEX_CAMERA_PROXY"
+      ],
+      "render_output_dir": "outputs/tools/needle/standalone/v01",
+      "view_target": [
+        0,
+        0,
+        -0.085
+      ],
+      "view_distance": 0.3,
+      "open_in_camera_view": false
+    }
+  ]
+}
