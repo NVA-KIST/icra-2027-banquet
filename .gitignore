@@ -5,6 +5,9 @@
 *.blend
 *.blend[0-9]*
 
+# Local robot demo sources and reference captures
+/assets/robots/doosan_m1013/3D_demo/
+
 # Local Python environments and caches
 .venv/
 venv/
